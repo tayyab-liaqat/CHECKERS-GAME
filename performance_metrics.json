@@ -1,0 +1,175 @@
+{
+  "games": [],
+  "ai_stats": [
+    {
+      "timestamp": "2025-12-20T18:06:27.193503",
+      "nodes_explored": 2528,
+      "time_taken": 2.0634806156158447,
+      "evaluation_score": 2.1,
+      "search_depth": 6,
+      "nodes_per_second": 1225.114489018604
+    },
+    {
+      "timestamp": "2025-12-20T18:09:10.480279",
+      "nodes_explored": 1294,
+      "time_taken": 1.1268811225891113,
+      "evaluation_score": 0.0,
+      "search_depth": 6,
+      "nodes_per_second": 1148.3021359226589
+    },
+    {
+      "timestamp": "2025-12-20T18:09:21.813502",
+      "nodes_explored": 184,
+      "time_taken": 0.25785136222839355,
+      "evaluation_score": 0.6000000000000001,
+      "search_depth": 6,
+      "nodes_per_second": 713.5894044143959
+    },
+    {
+      "timestamp": "2025-12-20T18:09:43.705904",
+      "nodes_explored": 2176,
+      "time_taken": 1.8372159004211426,
+      "evaluation_score": -1.1,
+      "search_depth": 6,
+      "nodes_per_second": 1184.4008096714156
+    }
+  ],
+  "training_sessions": [
+    {
+      "timestamp": "2025-12-20T18:11:46.980574",
+      "generations": 10,
+      "history": [
+        {
+          "generation": 1,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 2,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 3,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 4,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 5,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 6,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 7,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 8,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 9,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        },
+        {
+          "generation": 10,
+          "max_fitness": 0.3333333333333333,
+          "avg_fitness": 0.3333333333333332,
+          "min_fitness": 0.3333333333333333,
+          "best_weights": {
+            "piece_count": 1.0,
+            "king_count": 2.0,
+            "center_control": 0.5,
+            "mobility": 0.3,
+            "back_row_defense": 0.4
+          }
+        }
+      ]
+    }
+  ]
+}

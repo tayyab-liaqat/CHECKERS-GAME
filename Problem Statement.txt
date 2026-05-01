@@ -1,0 +1,159 @@
+Problem Statement
+
+Design a Checkers game-playing system that can:
+
+Make optimal decisions using game-tree search
+
+Learn better evaluation strategies automatically
+
+Provide explainable and visual feedback of AI decisions
+
+Evaluate its performance using standard AI metrics
+
+The challenge is to integrate search-based decision-making with learning-based optimization in a single intelligent system while ensuring usability and visualization through an interactive frontend.
+
+3. Project Objectives
+
+The main objectives of this project are:
+
+To implement a Checkers game engine using Minimax with Alpha-Beta pruning
+
+To design a feature-based board evaluation function
+
+To optimize evaluation parameters using a Genetic Algorithm
+
+To build a Python-based GUI for gameplay and visualization
+
+To analyze AI performance using metrics such as win rate, execution time, and convergence
+
+To provide explainability by displaying feature contributions and move evaluations
+
+4. AI Techniques Used
+
+This project integrates the following Artificial Intelligence paradigms:
+
+1. Game Strategy AI
+
+Minimax algorithm
+
+Alpha-Beta pruning for search optimization
+
+2. Evolutionary Computation
+
+Genetic Algorithm for evolving evaluation function weights
+
+Tournament selection, crossover, and mutation
+
+These techniques are combined in a meaningful way to create an adaptive and intelligent game-playing agent.
+
+5. System Overview
+Backend (Python)
+
+The backend will be responsible for:
+
+Checkers game rules and move generation
+
+Minimax search with Alpha-Beta pruning
+
+Board evaluation using weighted features
+
+Genetic Algorithm for learning optimal weights
+
+Performance logging and evaluation
+
+Frontend (Python GUI)
+
+The frontend will be developed using a suitable Python GUI framework such as:
+
+PyQt / PySide or
+
+HTMl/css or flask
+
+Frontend features include:
+
+Interactive Checkers board
+
+Human vs AI gameplay
+
+Step-by-step move visualization
+
+Display of evaluation scores and feature contributions
+
+Game statistics and performance graphs
+
+6. Evaluation Function Design
+
+The board evaluation function will be based on weighted features such as:
+
+Number of pieces
+
+Number of kings
+
+Control of central squares
+
+Piece mobility
+
+Defensive back-row structure
+
+The final evaluation score is computed as a weighted sum of these features. The Genetic Algorithm optimizes these weights to improve gameplay performance over time.
+
+7. Genetic Algorithm Design
+
+Chromosome Representation: Real-valued weights for evaluation features
+
+Population Size: 30–50 chromosomes
+
+Fitness Function: Win rate against baseline AI
+
+Selection Method: Tournament selection
+
+Crossover: Arithmetic crossover
+
+Mutation: Small random perturbations
+
+The GA evolves stronger evaluation strategies through self-play and competition.
+
+8. Performance Evaluation Metrics
+
+The system will be evaluated using at least two of the following metrics:
+
+Accuracy / Solution Quality:
+
+Win rate against baseline Minimax AI
+
+Execution Time:
+
+Average decision time per move
+
+Memory Usage:
+
+Number of nodes expanded in the search tree
+
+Convergence Rate:
+
+Improvement of fitness over GA generations
+
+Results will be presented using tables and graphs.
+
+9. Expected Outcomes
+
+A fully functional Checkers AI with adaptive learning capability
+
+Improved performance compared to fixed-heuristic Minimax agents
+
+Clear visualization of AI decision-making
+
+A modular and well-documented Python codebase
+
+Comprehensive performance analysis and evaluation report
+
+10. Tools & Technologies
+
+Programming Language: Python
+
+AI Algorithms: Minimax, Alpha-Beta Pruning, Genetic Algorithm
+
+GUI Framework: html/css or flask anything except:tkinter
+
+Visualization: Matplotlib / PyQt Charts
+
